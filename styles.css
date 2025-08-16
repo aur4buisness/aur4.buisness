@@ -1,0 +1,88 @@
+body{
+    background-image: url('Main_Wallpaper.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.design{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 0%;
+    color: whitesmoke;
+    font-size: 6rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    font-style: italic;
+}
+.welcome{
+    text-align: center;
+    margin-top: 200px;
+    color:whitesmoke;
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    font-style:initial;
+    margin-bottom: 0%;
+}
+.nav_buttons{
+    text-align: center;
+    margin-top: 0%;
+    color:whitesmoke;
+    font-size: auto;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    font-style: initial;
+    margin-bottom: 0%;
+    height: 10%;
+    width: 20%;
+    border-radius: 5px;
+    border: 1px solid whitesmoke;
+    transition: background-color 1s ease-in-out;
+    cursor:pointer;
+    position: relative;
+    display: inline;
+}
+.tagline{
+    text-align: center;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    color: whitesmoke;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    font-style: initial;
+
+
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+ @keyframes slideOut {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(100vw); opacity: 0; }
+    }
+
+.slide-out {
+    animation: slideOut 1s ease forwards;
+}
+
+.design {
+    animation:fadeIn 3s ease-in-out;
+}
+.welcome {
+    animation: fadeIn 2s ease-in-out;
+}
+.nav_buttons{
+    animation: fadeIn 2s ease-in-out;
+}
+.nav_buttons:hover{
+    background-color: thistle;
+    color:black;
+}
+.tagline {
+    animation: fadeIn 2s ease-in-out;
+}
